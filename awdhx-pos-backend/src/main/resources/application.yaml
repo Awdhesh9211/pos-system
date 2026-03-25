@@ -1,0 +1,21 @@
+spring:
+  # app name
+  application:
+    name: pos-saas
+  # DB
+  jpa:
+     hibernate:
+        ddl-auto: update
+     show-sql: true
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/pos_system
+    username: root
+    password: admin@123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    show-sql: true
+
+server:
+  port: 8080
+
+

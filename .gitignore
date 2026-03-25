@@ -1,0 +1,54 @@
+# ======================
+# GENERAL
+# ======================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/
+*.iml
+
+# ======================
+# NODE / REACT
+# ======================
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vite
+.vite/
+
+# ======================
+# SPRING BOOT / JAVA
+# ======================
+target/
+build/
+*.jar
+*.war
+*.class
+
+# Maven wrapper logs
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+!gradle-wrapper.jar
+
+# ======================
+# DATABASE
+# ======================
+*.db
+*.sqlite
+
+# ======================
+# OS FILES
+# ======================
+*.lock
